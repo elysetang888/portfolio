@@ -1,6 +1,6 @@
 # Elyse Tang — Portfolio
 
-Personal portfolio site for product roles. Scroll-driven home page with two project case-study subpages, plain HTML/CSS/JS — no framework, no build step.
+Personal portfolio site. Scroll-driven home page with two project case-study subpages, plain HTML/CSS/JS — no framework, no build step.
 
 Live at: https://elysetang888.github.io/portfolio/
 
